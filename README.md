@@ -176,4 +176,3 @@ Previous versions suffered from visual artifacting and stuttering due to resourc
 * **Scroll Speed:** The scroll delay variable represents milliseconds per pixel step; a lower value results in faster text movement.
 * **Offline Resilience:** If the server drops offline, the ESP32 will continue looping its current state (the local RTC maintains clock accuracy). It will automatically fetch the latest retained state upon reconnection.
 * **Hardware Compilation:** The provided firmware has not been comprehensively tested on all hardware variants. If the compiler raises library API version errors, report the output for adjustments.
->>>>>>> f4997079c83f72ac39853a27b4497639fd0d620f
